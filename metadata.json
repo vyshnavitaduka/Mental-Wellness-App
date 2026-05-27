@@ -1,0 +1,6 @@
+{
+  "name": "Mental Wellness Case Study Hub",
+  "description": "An interactive UX research hub, design system showcase, and clickable high-fidelity prototype of a calm, accessible mood-tracking and journaling application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
