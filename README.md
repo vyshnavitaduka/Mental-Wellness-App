@@ -1,24 +1,35 @@
-<<<<<<< HEAD
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Mental Wellness App
 
-# Run and deploy your AI Studio app
+## 📌 Description
+Mental Wellness App is a digital platform designed to support emotional well-being and mental health awareness. The application helps users manage stress, track moods, and access wellness resources through an interactive and user-friendly interface.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/b758eef9-e73d-4425-acdc-c08107693c00
+## 🚀 Features
+- Mood tracking system
+- Daily wellness activities
+- Guided mental health support
+- User-friendly interface
+- Personalized wellness recommendations
 
-## Run Locally
+---
 
-**Prerequisites:**  Node.js
+## 🛠️ Tech Stack
+- TypeScript
+- Node.js
+- Vite
+- Gemini API
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
-=======
-# Mental-Wellness-App
->>>>>>> fbaba13f14da2fbb21be7b34675dc85281a0615c
+## ⚙️ Setup & Run Locally
+
+### Prerequisites
+- Node.js installed
+
+### Steps
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/vyshnavitaduka/Mental-Wellness-App.git
+   cd Mental-Wellness-App
